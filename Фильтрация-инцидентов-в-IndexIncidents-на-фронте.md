@@ -1,5 +1,5 @@
 # IndexIncidents.vue
-Добавить
+1. Добавить
 ```javascript
 const state = reactive({
     // Для каждого фильтра
@@ -7,7 +7,7 @@ const state = reactive({
 })
 ```
 
-Добавить
+2. Добавить
 ```javascript
 watch(
     () => props.filters,
@@ -19,7 +19,7 @@ watch(
 )
 ```
 
-Добавить
+3. Добавить
 ```javascript
 function buildQuery(page = 1) {
     const query = {
@@ -44,3 +44,20 @@ function buildQuery(page = 1) {
     return query
 }
 ```
+# IncidentSearchInToolbar.vue
+4. Добавить
+```javascript
+//Названия фильтров для чипсов
+const filterLabels = {
+    // Для каждого фильтра
+    search_by_number: 'Номер',
+}
+```
+5. Добавить
+```javascript
+//Значение для сброса по умолчанию
+const filterDefaults = {
+    search_by_number: null,
+}
+```
+
