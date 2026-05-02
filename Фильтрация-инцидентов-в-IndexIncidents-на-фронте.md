@@ -2,7 +2,7 @@
 Добавить
 ```javascript
 const state = reactive({
-
+    // Для каждого фильтра
     search_by_number: props.filters.filter?.search_by_number ?? '',
 })
 ```
@@ -12,7 +12,7 @@ const state = reactive({
 watch(
     () => props.filters,
     (filters) => {
-
+        // Для каждого фильтра
         state.search_by_number = filters.filter?.search_by_number ?? ''
     },
     {deep: true, immediate: true}
